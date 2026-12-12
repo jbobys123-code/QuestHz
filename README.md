@@ -7,3 +7,5 @@ This project uses Generative AI.
 
 Go to Releases, click the Tag and that is where the zip containing the APK file is located.
 
+I have tested V2 it is up and running! Booyah!
+
