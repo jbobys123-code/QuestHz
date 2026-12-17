@@ -5,5 +5,4 @@ A reboot resets the rate. So you will have to change it back every time you full
 
 Uses [libadb-android](https://github.com/MuntashirAkon/libadb-android). Not affiliated with Meta.
 
-I have tested V2 it is up and running! Please for the love of god do NOT download v1.
 
